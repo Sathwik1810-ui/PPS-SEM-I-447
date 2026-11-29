@@ -57,40 +57,6 @@ The assignment consists of the following five problem statements:
 - Error-code management.
 - Avoiding global variables.
 - Understanding variable scope and lifetime.
-How It Works
-
-1. The user enters a word.
-2. The program compares the entered word with words in a predefined dictionary.
-3. Edit distance is calculated for each comparison.
-4. The program identifies the word with the minimum edit distance.
-5. The closest matching word is displayed as a spelling suggestion.
-
-💻 Sample Output
-
-===== SPELL CHECKER =====
-
-Enter a word: appl
-
-Did you mean: apple?
-
-Edit Distance: 1
-
-📚 Learning Outcomes
-
-Through this project, I gained practical experience in:
-
-- String processing and manipulation.
-- Implementing algorithms using C.
-- Understanding Dynamic Programming.
-- Breaking down problems into smaller functions.
-- Applying logical thinking to solve real-world problems.
-
-🔮 Future Enhancements
-
-- Implement a larger dictionary.
-- Support multiple spelling suggestions.
-- Add file handling to load words from external dictionary files.
-- Extend the program to check complete sentences.
 
 
 
@@ -144,6 +110,43 @@ Project Workflow:
 - Apply programming concepts to practical scenarios.
 - Improve code structure, readability, and reliability.
 - Gain hands-on experience with Git and GitHub.
+
+How It Works
+
+1. The user enters a word.
+2. The program compares the entered word with words in a predefined dictionary.
+3. Edit distance is calculated for each comparison.
+4. The program identifies the word with the minimum edit distance.
+5. The closest matching word is displayed as a spelling suggestion.
+
+💻 Sample Output
+
+===== SPELL CHECKER =====
+
+Enter a word: appl
+
+Did you mean: apple?
+
+Edit Distance: 1
+
+📚 Learning Outcomes
+
+Through this project, I gained practical experience in:
+
+- String processing and manipulation.
+- Implementing algorithms using C.
+- Understanding Dynamic Programming.
+- Breaking down problems into smaller functions.
+- Applying logical thinking to solve real-world problems.
+
+🔮 Future Enhancements
+
+- Implement a larger dictionary.
+- Support multiple spelling suggestions.
+- Add file handling to load words from external dictionary files.
+- Extend the program to check complete sentences.
+
+
 
 👨‍💻 Author
 
